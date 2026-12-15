@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T23:22:21.464Z",
+  "updatedAt": "2026-12-15T23:29:50.462Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -31,7 +31,7 @@
     {
       "id": "kuromi",
       "name": "Kuromi / Jester Bunny",
-      "count": 5
+      "count": 6
     },
     {
       "id": "christmas",
@@ -50,6 +50,36 @@
     }
   ],
   "assets": [
+    {
+      "id": "kuromis-sweet-and-happy-adventure-202612152327-cc6f4e",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "Kuromi’s Sweet and Happy Adventure",
+      "prompt": "Kuromi’s Sweet and Happy Adventure",
+      "model": "gpt-image-2.5-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T23:27:09.064Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 73,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-sweet-and-happy-adventure-202612152327-cc6f4e/vector.json"
+      }
+    },
     {
       "id": "kuromi-dancing-happily-in-the-flowers-202612151558-c40d02",
       "category": "kuromi",

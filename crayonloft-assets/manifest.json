@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:38:38.167Z",
+  "updatedAt": "2026-12-15T15:41:26.642Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -84,7 +84,7 @@
       "id": "dinosaur-202612151530-2b13b1",
       "category": "dinosaur",
       "categoryName": "Dinosaurs",
-      "title": "一只可爱的翼龙",
+      "title": "a cute pterosaur",
       "prompt": "一只可爱的翼龙",
       "model": "gpt-image-2.6-sunburst",
       "source": "ai",

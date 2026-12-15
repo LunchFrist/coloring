@@ -1,0 +1,27 @@
+{
+  "id": "little-dinos-birthday-202612151509-27fec8",
+  "category": "dinosaur",
+  "title": "Little Dino’s Birthday",
+  "prompt": "",
+  "finalPrompt": "",
+  "revisedPrompt": "",
+  "model": "reference",
+  "requestedSize": "",
+  "source": "reference",
+  "sourceFileName": "_.jpeg",
+  "width": 1024,
+  "height": 1400,
+  "regions": 26,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png",
+    "example.png",
+    "example.json"
+  ],
+  "createdAt": "2026-12-15T15:09:58.095Z",
+  "exampleUpdatedAt": "2026-12-15T15:27:33.567Z"
+}

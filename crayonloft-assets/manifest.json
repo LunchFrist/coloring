@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:47:05.540Z",
+  "updatedAt": "2026-12-15T15:49:25.215Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -31,7 +31,7 @@
     {
       "id": "kuromi",
       "name": "Kuromi / Jester Bunny",
-      "count": 2
+      "count": 3
     },
     {
       "id": "christmas",
@@ -50,6 +50,36 @@
     }
   ],
   "assets": [
+    {
+      "id": "kuromis-halloween-party-202612151547-033fbb",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "Kuromi’s Halloween Party",
+      "prompt": "Kuromi’s Halloween Party",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:47:44.574Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 92,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/vector.json"
+      }
+    },
     {
       "id": "kuromi-wearing-a-crown-of-thorns-202612151544-34466c",
       "category": "kuromi",

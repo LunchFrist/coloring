@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:53:48.845Z",
+  "updatedAt": "2026-12-15T15:55:32.512Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -31,7 +31,7 @@
     {
       "id": "kuromi",
       "name": "Kuromi / Jester Bunny",
-      "count": 3
+      "count": 4
     },
     {
       "id": "christmas",
@@ -50,6 +50,36 @@
     }
   ],
   "assets": [
+    {
+      "id": "kuromi-playing-with-colorful-balloons-202612151555-0de33a",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "Kuromi Playing with Colorful Balloons",
+      "prompt": "Kuromi Playing with Colorful Balloons",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:55:07.993Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 42,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-playing-with-colorful-balloons-202612151555-0de33a/vector.json"
+      }
+    },
     {
       "id": "kuromis-happy-tea-party-202612151553-9d74cb",
       "category": "kuromi",

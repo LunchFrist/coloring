@@ -1,0 +1,24 @@
+{
+  "id": "dinosaur-202612151530-2b13b1",
+  "category": "dinosaur",
+  "title": "a cute pterosaur",
+  "prompt": "一只可爱的翼龙",
+  "finalPrompt": "一只可爱的翼龙\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.6-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 39,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T15:30:44.867Z",
+  "titleUpdatedAt": "2026-12-15T15:40:47.020Z"
+}

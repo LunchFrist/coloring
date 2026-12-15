@@ -1,0 +1,86 @@
+{
+  "schema": "crayonloft-assets/v1",
+  "updatedAt": "2026-12-15T01:49:16.779Z",
+  "repository": {
+    "owner": "LunchFrist",
+    "repo": "coloring",
+    "branch": "main",
+    "pathPrefix": "crayonloft-assets"
+  },
+  "categories": [
+    {
+      "id": "dinosaur",
+      "name": "Dinosaurs",
+      "count": 1
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorns",
+      "count": 0
+    },
+    {
+      "id": "cat",
+      "name": "Cats",
+      "count": 0
+    },
+    {
+      "id": "dog",
+      "name": "Dogs",
+      "count": 0
+    },
+    {
+      "id": "kuromi",
+      "name": "Kuromi / Jester Bunny",
+      "count": 0
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "count": 0
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles",
+      "count": 0
+    },
+    {
+      "id": "robot",
+      "name": "Robots",
+      "count": 0
+    }
+  ],
+  "assets": [
+    {
+      "id": "little-dino-202612150126-c5202d",
+      "category": "dinosaur",
+      "categoryName": "Dinosaurs",
+      "title": "Little Dino",
+      "prompt": "",
+      "model": "reference",
+      "source": "reference",
+      "sourceFileName": "tatoo.jpeg",
+      "createdAt": "2026-12-15T01:26:03.643Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 10,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/original.png",
+        "line_png": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/line.png",
+        "fillable_svg": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/meta.json",
+        "vector_json": "crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dino-202612150126-c5202d/vector.json"
+      }
+    }
+  ],
+  "manifestRawUrl": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/manifest.json"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:55:32.512Z",
+  "updatedAt": "2026-12-15T23:22:21.464Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -31,7 +31,7 @@
     {
       "id": "kuromi",
       "name": "Kuromi / Jester Bunny",
-      "count": 4
+      "count": 5
     },
     {
       "id": "christmas",
@@ -50,6 +50,36 @@
     }
   ],
   "assets": [
+    {
+      "id": "kuromi-dancing-happily-in-the-flowers-202612151558-c40d02",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "Kuromi Dancing Happily in the Flowers",
+      "prompt": "Kuromi Dancing Happily in the Flowers",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:58:15.960Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 42,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-dancing-happily-in-the-flowers-202612151558-c40d02/vector.json"
+      }
+    },
     {
       "id": "kuromi-playing-with-colorful-balloons-202612151555-0de33a",
       "category": "kuromi",

@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:41:26.642Z",
+  "updatedAt": "2026-12-15T15:47:05.540Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -31,7 +31,7 @@
     {
       "id": "kuromi",
       "name": "Kuromi / Jester Bunny",
-      "count": 1
+      "count": 2
     },
     {
       "id": "christmas",
@@ -50,6 +50,36 @@
     }
   ],
   "assets": [
+    {
+      "id": "kuromi-wearing-a-crown-of-thorns-202612151544-34466c",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "Kuromi Wearing a Crown of Thorns",
+      "prompt": "Kuromi Wearing a Crown of Thorns",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:44:29.986Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 50,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/vector.json"
+      }
+    },
     {
       "id": "kuromis-christmas-202612151537-ebb12d",
       "category": "kuromi",

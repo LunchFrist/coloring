@@ -1,0 +1,23 @@
+{
+  "id": "kuromi-wearing-a-crown-of-thorns-202612151544-34466c",
+  "category": "kuromi",
+  "title": "Kuromi Wearing a Crown of Thorns",
+  "prompt": "Kuromi Wearing a Crown of Thorns",
+  "finalPrompt": "Kuromi Wearing a Crown of Thorns\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.6-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 50,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T15:44:29.986Z"
+}

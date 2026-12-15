@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:27:59.167Z",
+  "updatedAt": "2026-12-15T15:38:38.167Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -11,7 +11,7 @@
     {
       "id": "dinosaur",
       "name": "Dinosaurs",
-      "count": 3
+      "count": 4
     },
     {
       "id": "unicorn",
@@ -31,7 +31,7 @@
     {
       "id": "kuromi",
       "name": "Kuromi / Jester Bunny",
-      "count": 0
+      "count": 1
     },
     {
       "id": "christmas",
@@ -50,6 +50,66 @@
     }
   ],
   "assets": [
+    {
+      "id": "kuromis-christmas-202612151537-ebb12d",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "kuromi‘s Christmas",
+      "prompt": "kuromi‘s Christmas",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:37:36.460Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 117,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-christmas-202612151537-ebb12d/vector.json"
+      }
+    },
+    {
+      "id": "dinosaur-202612151530-2b13b1",
+      "category": "dinosaur",
+      "categoryName": "Dinosaurs",
+      "title": "一只可爱的翼龙",
+      "prompt": "一只可爱的翼龙",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:30:44.867Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 39,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/original.png",
+        "line_png": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/line.png",
+        "fillable_svg": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/meta.json",
+        "vector_json": "crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/dinosaur-202612151530-2b13b1/vector.json"
+      }
+    },
     {
       "id": "little-dinos-birthday-202612151509-27fec8",
       "category": "dinosaur",

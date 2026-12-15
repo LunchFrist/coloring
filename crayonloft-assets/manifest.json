@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T07:42:50.681Z",
+  "updatedAt": "2026-12-15T15:27:59.167Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -11,7 +11,7 @@
     {
       "id": "dinosaur",
       "name": "Dinosaurs",
-      "count": 2
+      "count": 3
     },
     {
       "id": "unicorn",
@@ -50,6 +50,41 @@
     }
   ],
   "assets": [
+    {
+      "id": "little-dinos-birthday-202612151509-27fec8",
+      "category": "dinosaur",
+      "categoryName": "Dinosaurs",
+      "title": "Little Dino’s Birthday",
+      "prompt": "",
+      "model": "reference",
+      "source": "reference",
+      "sourceFileName": "_.jpeg",
+      "createdAt": "2026-12-15T15:09:58.095Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 26,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/original.png",
+        "line_png": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/line.png",
+        "fillable_svg": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/thumb.webp",
+        "example_png": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/example.png",
+        "example_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/example.png",
+        "example_json": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/example.json",
+        "example_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/example.json",
+        "meta_json": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/meta.json",
+        "vector_json": "crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/little-dinos-birthday-202612151509-27fec8/vector.json"
+      }
+    },
     {
       "id": "cute-baby-t-rex-202612150742-8ce1df",
       "category": "dinosaur",

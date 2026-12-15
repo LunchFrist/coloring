@@ -1,0 +1,23 @@
+{
+  "id": "kuromi-chasing-butterflies-202612152330-3bdbb7",
+  "category": "kuromi",
+  "title": "Kuromi Chasing Butterflies",
+  "prompt": "Kuromi Chasing Butterflies",
+  "finalPrompt": "Kuromi Chasing Butterflies\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 74,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:30:29.696Z"
+}

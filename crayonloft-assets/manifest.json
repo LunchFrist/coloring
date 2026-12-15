@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T01:49:16.779Z",
+  "updatedAt": "2026-12-15T07:42:50.681Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -11,7 +11,7 @@
     {
       "id": "dinosaur",
       "name": "Dinosaurs",
-      "count": 1
+      "count": 2
     },
     {
       "id": "unicorn",
@@ -50,6 +50,37 @@
     }
   ],
   "assets": [
+    {
+      "id": "cute-baby-t-rex-202612150742-8ce1df",
+      "category": "dinosaur",
+      "categoryName": "Dinosaurs",
+      "title": "Cute Baby T-Rex",
+      "prompt": "",
+      "model": "reference",
+      "source": "reference",
+      "sourceFileName": "image (40).jpg",
+      "createdAt": "2026-12-15T07:42:22.400Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 50,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/original.png",
+        "line_png": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/line.png",
+        "fillable_svg": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/meta.json",
+        "vector_json": "crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/dinosaur/cute-baby-t-rex-202612150742-8ce1df/vector.json"
+      }
+    },
     {
       "id": "little-dino-202612150126-c5202d",
       "category": "dinosaur",

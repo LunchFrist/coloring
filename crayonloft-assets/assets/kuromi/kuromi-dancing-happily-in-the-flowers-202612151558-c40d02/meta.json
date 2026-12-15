@@ -1,0 +1,23 @@
+{
+  "id": "kuromi-dancing-happily-in-the-flowers-202612151558-c40d02",
+  "category": "kuromi",
+  "title": "Kuromi Dancing Happily in the Flowers",
+  "prompt": "Kuromi Dancing Happily in the Flowers",
+  "finalPrompt": "Kuromi Dancing Happily in the Flowers\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.6-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 42,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T15:58:15.960Z"
+}

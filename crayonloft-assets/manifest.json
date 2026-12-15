@@ -1,6 +1,6 @@
 {
   "schema": "crayonloft-assets/v1",
-  "updatedAt": "2026-12-15T15:49:25.215Z",
+  "updatedAt": "2026-12-15T15:53:48.845Z",
   "repository": {
     "owner": "LunchFrist",
     "repo": "coloring",
@@ -51,6 +51,36 @@
   ],
   "assets": [
     {
+      "id": "kuromis-happy-tea-party-202612151553-9d74cb",
+      "category": "kuromi",
+      "categoryName": "Kuromi / Jester Bunny",
+      "title": "Kuromi’s Happy Tea Party",
+      "prompt": "Kuromi’s Happy Tea Party",
+      "model": "gpt-image-2.6-sunburst",
+      "source": "ai",
+      "createdAt": "2026-12-15T15:53:23.997Z",
+      "width": 1024,
+      "height": 1400,
+      "regions": 136,
+      "closed": true,
+      "files": {
+        "original_png": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/original.png",
+        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/original.png",
+        "line_png": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/line.png",
+        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/line.png",
+        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/fillable.svg",
+        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/fillable.svg",
+        "print_pdf": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/print.pdf",
+        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/print.pdf",
+        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/thumb.webp",
+        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/thumb.webp",
+        "meta_json": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/meta.json",
+        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/meta.json",
+        "vector_json": "crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/vector.json",
+        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-happy-tea-party-202612151553-9d74cb/vector.json"
+      }
+    },
+    {
       "id": "kuromis-halloween-party-202612151547-033fbb",
       "category": "kuromi",
       "categoryName": "Kuromi / Jester Bunny",
@@ -78,36 +108,6 @@
         "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/meta.json",
         "vector_json": "crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/vector.json",
         "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromis-halloween-party-202612151547-033fbb/vector.json"
-      }
-    },
-    {
-      "id": "kuromi-wearing-a-crown-of-thorns-202612151544-34466c",
-      "category": "kuromi",
-      "categoryName": "Kuromi / Jester Bunny",
-      "title": "Kuromi Wearing a Crown of Thorns",
-      "prompt": "Kuromi Wearing a Crown of Thorns",
-      "model": "gpt-image-2.6-sunburst",
-      "source": "ai",
-      "createdAt": "2026-12-15T15:44:29.986Z",
-      "width": 1024,
-      "height": 1400,
-      "regions": 50,
-      "closed": true,
-      "files": {
-        "original_png": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/original.png",
-        "original_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/original.png",
-        "line_png": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/line.png",
-        "line_png_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/line.png",
-        "fillable_svg": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/fillable.svg",
-        "fillable_svg_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/fillable.svg",
-        "print_pdf": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/print.pdf",
-        "print_pdf_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/print.pdf",
-        "thumb_webp": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/thumb.webp",
-        "thumb_webp_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/thumb.webp",
-        "meta_json": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/meta.json",
-        "meta_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/meta.json",
-        "vector_json": "crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/vector.json",
-        "vector_json_raw": "https://raw.githubusercontent.com/LunchFrist/coloring/main/crayonloft-assets/assets/kuromi/kuromi-wearing-a-crown-of-thorns-202612151544-34466c/vector.json"
       }
     },
     {

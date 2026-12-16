@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-car-with-big-round-eyes-and-a-smile-202612160217-2a497a",
+  "category": "cute",
+  "title": "A cute car with big round eyes and a smile",
+  "prompt": "A cute car with big round eyes and a smile",
+  "finalPrompt": "A cute car with big round eyes and a smile\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 25,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:17:58.146Z",
+  "contentDescription": "A cheerful little car with big round eyes and a smile has simple, bold outlines for young artists; print this easy car coloring page for kids.",
+  "fileName": "cute-smiling-car-coloring-page.webp",
+  "altText": "Cute car coloring page with big round eyes and a cheerful smile",
+  "caption": "A cheerful little car with big round eyes and a smile has simple, bold outlines for young artists; print this easy car coloring page for kids.",
+  "groupH3": "Cute car coloring pages",
+  "seoTitle": "Cute Smiling Car Coloring Page for Kids Printable",
+  "seoDescription": "Print this free cute car coloring page as an A4 PDF or color online. Big round eyes, a happy smile, and bold outlines make it fun for kids.",
+  "seoKeywords": [
+    "cute car coloring page",
+    "smiling car coloring page",
+    "car coloring page for kids",
+    "easy car coloring sheet",
+    "printable car coloring page",
+    "vehicle coloring page",
+    "free car coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:18:09.919Z",
+  "visionModel": "gpt-5.6-sol"
+}

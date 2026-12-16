@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-smiling-ice-cream-cone-with-a-cherry-on-t-202612160212-a0b3f8",
+  "category": "cute",
+  "title": "A cute smiling ice cream cone with a cherry on top",
+  "prompt": "A cute smiling ice cream cone with a cherry on top",
+  "finalPrompt": "A cute smiling ice cream cone with a cherry on top\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 28,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:13:00.442Z",
+  "contentDescription": "A cheerful ice cream cone topped with a cherry features bold, simple shapes for preschoolers enjoying a cute ice cream coloring page.",
+  "fileName": "cute-ice-cream-cone-coloring-page.webp",
+  "altText": "Smiling ice cream cone coloring page with a cherry on top",
+  "caption": "A cheerful ice cream cone topped with a cherry features bold, simple shapes for preschoolers enjoying a cute ice cream coloring page.",
+  "groupH3": "Cute ice cream cone coloring pages",
+  "seoTitle": "Cute Ice Cream Cone With Cherry Coloring Page",
+  "seoDescription": "Color this smiling ice cream cone topped with a cherry. Download the free printable A4 PDF or enjoy coloring online with young children.",
+  "seoKeywords": [
+    "cute ice cream coloring page",
+    "ice cream cone coloring page",
+    "smiling ice cream printable",
+    "cherry ice cream coloring page",
+    "kawaii ice cream coloring page",
+    "free printable ice cream page",
+    "preschool food coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:13:09.220Z",
+  "visionModel": "gpt-5.6-sol"
+}

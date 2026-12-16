@@ -1,0 +1,41 @@
+{
+  "id": "kuromi-with-a-big-heart-of-love-202612152331-7a2f5e",
+  "category": "kuromi",
+  "title": "Kuromi with a Big Heart of Love",
+  "prompt": "Kuromi with a Big Heart of Love",
+  "finalPrompt": "Kuromi with a Big Heart of Love\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 26,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:31:03.040Z",
+  "contentDescription": "Kuromi hugs a giant heart surrounded by little hearts and sparkles, with bold outlines suited to ages 4 and up; print this Kuromi heart coloring page.",
+  "fileName": "kuromi-heart-coloring-page.webp",
+  "altText": "Kuromi holding a big heart coloring page with a skull on her hood",
+  "caption": "Kuromi hugs a giant heart surrounded by little hearts and sparkles, with bold outlines suited to ages 4 and up; print this Kuromi heart coloring page.",
+  "groupH3": "Kuromi coloring pages",
+  "seoTitle": "Cute Kuromi With a Big Heart Coloring Page",
+  "seoDescription": "Color Kuromi hugging a giant heart with little hearts and sparkles. Download a free printable A4 PDF or enjoy this cute coloring page online.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi heart coloring page",
+    "kuromi printable",
+    "sanrio coloring page",
+    "cute kuromi coloring sheet",
+    "free coloring page",
+    "kuromi with heart"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:32:34.157Z",
+  "visionModel": "gpt-5.6-sol"
+}

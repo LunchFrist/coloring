@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-unicorn-with-a-cupcake-on-its-horn-202612160258-5463df",
+  "category": "unicorn",
+  "title": "A cute unicorn with a cupcake on its horn",
+  "prompt": "A cute unicorn with a cupcake on its horn",
+  "finalPrompt": "A cute unicorn with a cupcake on its horn\n\nScene object limit (easy level, 简单（2–3 个物体）): show 2 to 3 main objects (at most 3 main objects) in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 3,
+  "objectTier": "easy",
+  "width": 1024,
+  "height": 1400,
+  "regions": 36,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:58:41.788Z",
+  "contentDescription": "A smiling unicorn wears a cupcake on its horn, with bold, clear outlines suited to ages 4 to 8; print this unicorn cupcake coloring page for fun.",
+  "fileName": "unicorn-cupcake-coloring-page.webp",
+  "altText": "Cute unicorn with a cupcake perched on its horn coloring page",
+  "caption": "A smiling unicorn wears a cupcake on its horn, with bold, clear outlines suited to ages 4 to 8; print this unicorn cupcake coloring page for fun.",
+  "groupH3": "Unicorn cupcake coloring pages",
+  "seoTitle": "Cute Unicorn With Cupcake Coloring Page to Print",
+  "seoDescription": "Color a cheerful unicorn with a cupcake perched on its horn. Download this free printable A4 PDF or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "unicorn cupcake coloring page",
+    "unicorn coloring page",
+    "cute unicorn printable",
+    "cupcake coloring page",
+    "free unicorn coloring sheet",
+    "unicorn coloring for kids",
+    "printable unicorn pdf"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:59:43.994Z",
+  "visionModel": "gpt-5.6-sol"
+}

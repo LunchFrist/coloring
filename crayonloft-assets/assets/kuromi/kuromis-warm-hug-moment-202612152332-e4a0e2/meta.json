@@ -1,0 +1,41 @@
+{
+  "id": "kuromis-warm-hug-moment-202612152332-e4a0e2",
+  "category": "kuromi",
+  "title": "Kuromi’s Warm Hug Moment",
+  "prompt": "Kuromi’s Warm Hug Moment",
+  "finalPrompt": "Kuromi’s Warm Hug Moment\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 39,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:32:48.711Z",
+  "contentDescription": "Kuromi cuddles a sweet teddy bear among hearts and flowers, with bold outlines suited to young artists; print this free Kuromi hug coloring page for ages 4 to 8.",
+  "fileName": "kuromi-hugging-teddy-bear-coloring-page.webp",
+  "altText": "Kuromi hugging a bow-wearing teddy bear coloring page",
+  "caption": "Kuromi cuddles a sweet teddy bear among hearts and flowers, with bold outlines suited to young artists; print this free Kuromi hug coloring page for ages 4 to 8.",
+  "groupH3": "Kuromi coloring pages",
+  "seoTitle": "Kuromi Hugging a Teddy Bear Coloring Page",
+  "seoDescription": "Color Kuromi sharing a cozy hug with a bow-wearing teddy bear, surrounded by hearts and flowers. Get the free printable A4 PDF or color online.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi teddy bear coloring page",
+    "kuromi hug coloring sheet",
+    "sanrio coloring page",
+    "cute kuromi printable",
+    "free kuromi coloring page",
+    "kuromi coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:31:03.669Z",
+  "visionModel": "gpt-5.6-sol"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kuromi-playing-music-happily-202612152333-7d891f",
+  "category": "kuromi",
+  "title": "Kuromi Playing Music Happily",
+  "prompt": "Kuromi Playing Music Happily",
+  "finalPrompt": "Kuromi Playing Music Happily\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 61,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:33:05.112Z",
+  "contentDescription": "Kuromi happily strums a guitar on a heart-trimmed stage, offering a fun Kuromi playing music coloring page for children ages 5 to 9.",
+  "fileName": "kuromi-playing-guitar-coloring-page.webp",
+  "altText": "Happy Kuromi playing a guitar coloring page",
+  "caption": "Kuromi happily strums a guitar on a heart-trimmed stage, offering a fun Kuromi playing music coloring page for children ages 5 to 9.",
+  "groupH3": "Kuromi playing music coloring pages",
+  "seoTitle": "Kuromi Playing Guitar Coloring Page for Kids",
+  "seoDescription": "Color happy Kuromi playing guitar with music notes and stars. Download the free printable A4 PDF or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi playing guitar",
+    "kuromi playing music coloring page",
+    "cute kuromi printable",
+    "free kuromi coloring page",
+    "music coloring page for kids",
+    "printable kuromi a4 pdf",
+    "kuromi coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:30:34.166Z",
+  "visionModel": "gpt-5.6-sol"
+}

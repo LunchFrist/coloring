@@ -1,0 +1,41 @@
+{
+  "id": "kuromis-joyful-picnic-202612152331-86d682",
+  "category": "kuromi",
+  "title": "Kuromi’s Joyful Picnic",
+  "prompt": "Kuromi’s Joyful Picnic",
+  "finalPrompt": "Kuromi’s Joyful Picnic\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 151,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:31:55.661Z",
+  "contentDescription": "Kuromi enjoys a picnic with a teddy bear, cupcake, fruit, and basket, while bold outlines suit ages 5 to 9; print this free picnic coloring page.",
+  "fileName": "kuromi-picnic-coloring-page.webp",
+  "altText": "Kuromi picnic coloring page with a skull-marked hood",
+  "caption": "Kuromi enjoys a picnic with a teddy bear, cupcake, fruit, and basket, while bold outlines suit ages 5 to 9; print this free picnic coloring page.",
+  "groupH3": "Kuromi picnic coloring pages",
+  "seoTitle": "Kuromi Picnic Coloring Page for Kids to Print",
+  "seoDescription": "Print a free A4 PDF of Kuromi enjoying a picnic with a teddy bear, cupcake, fruit, and basket, or color this cheerful scene online.",
+  "seoKeywords": [
+    "kuromi picnic coloring page",
+    "kuromi coloring page",
+    "free printable coloring page",
+    "kuromi picnic printable",
+    "sanrio coloring page",
+    "picnic coloring page for kids",
+    "cute character coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:31:49.560Z",
+  "visionModel": "gpt-5.6-sol"
+}

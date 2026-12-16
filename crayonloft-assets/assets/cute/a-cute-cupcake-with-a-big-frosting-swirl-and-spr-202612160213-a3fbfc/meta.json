@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-cupcake-with-a-big-frosting-swirl-and-spr-202612160213-a3fbfc",
+  "category": "cute",
+  "title": "A cute cupcake with a big frosting swirl and sprinkles",
+  "prompt": "A cute cupcake with a big frosting swirl and sprinkles",
+  "finalPrompt": "A cute cupcake with a big frosting swirl and sprinkles\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 22,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:13:23.990Z",
+  "contentDescription": "A cute cupcake features tall swirled frosting and sprinkles, with bold simple sections for young artists; print this easy cupcake coloring page for ages 3 to 7.",
+  "fileName": "cute-cupcake-coloring-page.webp",
+  "altText": "Cute cupcake coloring page with a tall frosting swirl",
+  "caption": "A cute cupcake features tall swirled frosting and sprinkles, with bold simple sections for young artists; print this easy cupcake coloring page for ages 3 to 7.",
+  "groupH3": "Cute cupcake coloring pages",
+  "seoTitle": "Cute Cupcake Coloring Page for Kids to Print",
+  "seoDescription": "Download a free printable A4 PDF cupcake coloring page with swirled frosting and sprinkles, or enjoy coloring online for creative fun.",
+  "seoKeywords": [
+    "cupcake coloring page",
+    "cute cupcake coloring page",
+    "printable cupcake coloring page",
+    "cupcake coloring sheet",
+    "easy cupcake coloring page",
+    "free cupcake coloring page",
+    "dessert coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:14:00.342Z",
+  "visionModel": "gpt-5.6-sol"
+}

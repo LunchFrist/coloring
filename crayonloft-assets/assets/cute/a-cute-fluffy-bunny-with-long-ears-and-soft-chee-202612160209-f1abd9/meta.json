@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-fluffy-bunny-with-long-ears-and-soft-chee-202612160209-f1abd9",
+  "category": "cute",
+  "title": "A cute fluffy bunny with long ears and soft cheeks",
+  "prompt": "A cute fluffy bunny with long ears and soft cheeks",
+  "finalPrompt": "A cute fluffy bunny with long ears and soft cheeks\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 16,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:09:49.664Z",
+  "contentDescription": "A smiling fluffy bunny sits with long floppy ears and simple open shapes, making this cute bunny coloring page ideal for ages 3 to 7.",
+  "fileName": "cute-fluffy-bunny-coloring-page.webp",
+  "altText": "Cute fluffy bunny with long floppy ears coloring page",
+  "caption": "A smiling fluffy bunny sits with long floppy ears and simple open shapes, making this cute bunny coloring page ideal for ages 3 to 7.",
+  "groupH3": "Cute fluffy bunny coloring pages",
+  "seoTitle": "Cute Fluffy Bunny Coloring Page for Kids",
+  "seoDescription": "Download a free printable A4 PDF of this cute fluffy bunny coloring page with long floppy ears, or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "cute bunny coloring page",
+    "fluffy bunny coloring page",
+    "rabbit coloring page for kids",
+    "printable bunny coloring page",
+    "free bunny coloring sheet",
+    "easy rabbit coloring page",
+    "a4 bunny coloring pdf",
+    "bunny coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:10:01.434Z",
+  "visionModel": "gpt-5.6-sol"
+}

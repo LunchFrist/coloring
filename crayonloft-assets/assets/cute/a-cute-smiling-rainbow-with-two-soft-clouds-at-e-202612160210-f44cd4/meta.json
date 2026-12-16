@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-smiling-rainbow-with-two-soft-clouds-at-e-202612160210-f44cd4",
+  "category": "cute",
+  "title": "A cute smiling rainbow with two soft clouds at each end",
+  "prompt": "A cute smiling rainbow with two soft clouds at each end",
+  "finalPrompt": "A cute smiling rainbow with two soft clouds at each end\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 9,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:10:46.516Z",
+  "contentDescription": "A cheerful rainbow rests between two soft clouds, featuring bold simple shapes ideal for preschoolers seeking an easy rainbow coloring page.",
+  "fileName": "cute-smiling-rainbow-coloring-page.webp",
+  "altText": "Cute smiling rainbow with two fluffy clouds coloring page",
+  "caption": "A cheerful rainbow rests between two soft clouds, featuring bold simple shapes ideal for preschoolers seeking an easy rainbow coloring page.",
+  "groupH3": "Cute rainbow coloring pages for preschoolers",
+  "seoTitle": "Cute Smiling Rainbow Coloring Page for Kids",
+  "seoDescription": "Color this cute smiling rainbow between two fluffy clouds. Download the free printable A4 PDF or enjoy coloring online with young children.",
+  "seoKeywords": [
+    "cute rainbow coloring page",
+    "smiling rainbow coloring page",
+    "rainbow and clouds coloring page",
+    "easy rainbow coloring page",
+    "rainbow coloring page for kids",
+    "preschool rainbow coloring sheet",
+    "free printable rainbow coloring page",
+    "kawaii rainbow coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:10:59.195Z",
+  "visionModel": "gpt-5.6-sol"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-smiling-rocket-ship-with-a-friendly-face-202612160216-ea1fca",
+  "category": "cute",
+  "title": "A cute smiling rocket ship with a friendly face",
+  "prompt": "A cute smiling rocket ship with a friendly face",
+  "finalPrompt": "A cute smiling rocket ship with a friendly face\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 14,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:16:14.836Z",
+  "contentDescription": "A happy rocket ship blasts off with a friendly face and flame-shaped exhaust, featuring bold outlines for young children; print this easy rocket coloring page for kids.",
+  "fileName": "smiling-rocket-ship-coloring-page.webp",
+  "altText": "Smiling rocket ship coloring page with a cheerful face in a round window",
+  "caption": "A happy rocket ship blasts off with a friendly face and flame-shaped exhaust, featuring bold outlines for young children; print this easy rocket coloring page for kids.",
+  "groupH3": "Cute rocket ship coloring pages",
+  "seoTitle": "Cute Smiling Rocket Ship Coloring Page for Kids",
+  "seoDescription": "Color a cute rocket ship with a smiling face and flame-shaped exhaust. Get this free printable A4 PDF or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "rocket ship coloring page",
+    "smiling rocket coloring page",
+    "cute rocket coloring sheet",
+    "rocket coloring page for kids",
+    "free printable rocket coloring page",
+    "space coloring page",
+    "easy rocket coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:16:24.999Z",
+  "visionModel": "gpt-5.6-sol"
+}

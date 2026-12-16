@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-birthday-cake-with-candles-and-a-smiling--202612160218-0af8db",
+  "category": "cute",
+  "title": "A cute birthday cake with candles and a smiling face",
+  "prompt": "A cute birthday cake with candles and a smiling face",
+  "finalPrompt": "A cute birthday cake with candles and a smiling face\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 29,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:18:58.147Z",
+  "contentDescription": "A smiling birthday cake with two candles and simple bold outlines makes this cute birthday cake coloring page ideal for ages 3 to 8.",
+  "fileName": "cute-birthday-cake-coloring-page.webp",
+  "altText": "Cute birthday cake with two striped candles coloring page",
+  "caption": "A smiling birthday cake with two candles and simple bold outlines makes this cute birthday cake coloring page ideal for ages 3 to 8.",
+  "groupH3": "Cute birthday cake coloring pages",
+  "seoTitle": "Cute Birthday Cake Coloring Page for Kids",
+  "seoDescription": "Color a smiling birthday cake with two glowing candles and sprinkles. Download the free printable A4 PDF or enjoy coloring online.",
+  "seoKeywords": [
+    "cute birthday cake coloring page",
+    "birthday cake coloring page",
+    "smiling cake coloring page",
+    "cake with candles coloring page",
+    "birthday coloring pages for kids",
+    "easy cake coloring sheet",
+    "free printable birthday cake",
+    "a4 cake coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:19:05.041Z",
+  "visionModel": "gpt-5.6-sol"
+}

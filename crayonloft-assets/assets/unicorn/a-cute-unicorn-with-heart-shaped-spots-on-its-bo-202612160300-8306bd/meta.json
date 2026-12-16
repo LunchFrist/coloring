@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-unicorn-with-heart-shaped-spots-on-its-bo-202612160300-8306bd",
+  "category": "unicorn",
+  "title": "A cute unicorn with heart-shaped spots on its body",
+  "prompt": "A cute unicorn with heart-shaped spots on its body",
+  "finalPrompt": "A cute unicorn with heart-shaped spots on its body\n\nScene object limit (easy level, 简单（2–3 个物体）): show 2 to 3 main objects (at most 3 main objects) in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 3,
+  "objectTier": "easy",
+  "width": 1024,
+  "height": 1400,
+  "regions": 36,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T03:00:56.487Z",
+  "contentDescription": "A smiling unicorn with a flowing mane and heart-shaped spots makes an easy coloring page for kids ages 3 to 8 to print and enjoy.",
+  "fileName": "cute-unicorn-heart-spots-coloring-page.webp",
+  "altText": "Cute unicorn coloring page with heart-shaped spots on its body",
+  "caption": "A smiling unicorn with a flowing mane and heart-shaped spots makes an easy coloring page for kids ages 3 to 8 to print and enjoy.",
+  "groupH3": "Cute unicorn coloring pages",
+  "seoTitle": "Cute Unicorn with Heart Spots Coloring Page",
+  "seoDescription": "Color a smiling unicorn with heart-shaped spots and a flowing mane. Download this free printable A4 PDF or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "unicorn coloring page",
+    "cute unicorn coloring page",
+    "heart unicorn coloring page",
+    "unicorn coloring sheet",
+    "printable unicorn coloring page",
+    "free unicorn coloring page",
+    "unicorn coloring page for kids"
+  ],
+  "visionUpdatedAt": "2026-12-16T03:01:10.002Z",
+  "visionModel": "gpt-5.6-sol"
+}

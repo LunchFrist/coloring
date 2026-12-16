@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-chubby-snowman-with-a-scarf-and-a-big-smi-202612160219-a10957",
+  "category": "cute",
+  "title": "A cute chubby snowman with a scarf and a big smile",
+  "prompt": "A cute chubby snowman with a scarf and a big smile",
+  "finalPrompt": "A cute chubby snowman with a scarf and a big smile\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 47,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:19:21.932Z",
+  "contentDescription": "A cheerful chubby snowman wears a warm striped scarf and heart-shaped mittens, with simple bold outlines for young children; print this easy snowman coloring page.",
+  "fileName": "chubby-snowman-coloring-page.webp",
+  "altText": "Smiling chubby snowman wearing a striped scarf coloring page",
+  "caption": "A cheerful chubby snowman wears a warm striped scarf and heart-shaped mittens, with simple bold outlines for young children; print this easy snowman coloring page.",
+  "groupH3": "Cute snowman coloring pages",
+  "seoTitle": "Cute Chubby Snowman Coloring Page to Print",
+  "seoDescription": "Print this free A4 PDF of a smiling chubby snowman in a striped scarf, or color online for a cheerful winter activity kids will love.",
+  "seoKeywords": [
+    "snowman coloring page",
+    "cute snowman coloring page",
+    "chubby snowman printable",
+    "winter coloring page",
+    "snowman coloring sheet",
+    "free printable snowman",
+    "easy coloring page for kids"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:19:36.295Z",
+  "visionModel": "gpt-5.6-sol"
+}

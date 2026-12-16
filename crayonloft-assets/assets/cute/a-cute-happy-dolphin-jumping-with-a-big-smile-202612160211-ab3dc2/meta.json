@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-happy-dolphin-jumping-with-a-big-smile-202612160211-ab3dc2",
+  "category": "cute",
+  "title": "A cute happy dolphin jumping with a big smile",
+  "prompt": "A cute happy dolphin jumping with a big smile",
+  "finalPrompt": "A cute happy dolphin jumping with a big smile\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 10,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:11:15.459Z",
+  "contentDescription": "A cheerful dolphin leaps above playful ocean splashes, offering an easy happy dolphin coloring page with bold shapes for children ages 3 to 8.",
+  "fileName": "happy-jumping-dolphin-coloring-page.webp",
+  "altText": "Happy jumping dolphin with a big smile coloring page",
+  "caption": "A cheerful dolphin leaps above playful ocean splashes, offering an easy happy dolphin coloring page with bold shapes for children ages 3 to 8.",
+  "groupH3": "Happy jumping dolphin coloring pages",
+  "seoTitle": "Cute Happy Jumping Dolphin Coloring Page",
+  "seoDescription": "Color this happy jumping dolphin with a big smile and ocean splashes. Download the free printable A4 PDF or enjoy coloring online.",
+  "seoKeywords": [
+    "happy dolphin coloring page",
+    "jumping dolphin coloring page",
+    "cute dolphin coloring page",
+    "dolphin coloring page for kids",
+    "easy dolphin coloring sheet",
+    "free printable dolphin coloring page",
+    "ocean animal coloring page",
+    "dolphin coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:11:23.875Z",
+  "visionModel": "gpt-5.6-sol"
+}

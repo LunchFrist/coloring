@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-little-fish-with-big-eyes-and-colorful-sc-202612160211-7ad4ae",
+  "category": "cute",
+  "title": "A cute little fish with big eyes and colorful scales",
+  "prompt": "A cute little fish with big eyes and colorful scales",
+  "finalPrompt": "A cute little fish with big eyes and colorful scales\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 19,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:11:40.378Z",
+  "contentDescription": "A smiling little fish with rounded scales and big eyes makes an easy fish coloring page for preschoolers; print the free A4 sheet.",
+  "fileName": "cute-little-fish-coloring-page.webp",
+  "altText": "Cute little fish with big eyes coloring page",
+  "caption": "A smiling little fish with rounded scales and big eyes makes an easy fish coloring page for preschoolers; print the free A4 sheet.",
+  "groupH3": "Cute fish coloring pages",
+  "seoTitle": "Cute Little Fish Coloring Page With Big Eyes",
+  "seoDescription": "Print this free A4 PDF of a cute little fish with big eyes and rounded scales, or color the cheerful fish online with your favorite colors.",
+  "seoKeywords": [
+    "cute fish coloring page",
+    "little fish coloring page",
+    "fish coloring sheet",
+    "fish coloring page for kids",
+    "easy fish coloring page",
+    "preschool fish coloring page",
+    "printable fish coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:11:52.915Z",
+  "visionModel": "gpt-5.6-sol"
+}

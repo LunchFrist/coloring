@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-round-piglet-with-a-curly-tail-and-rosy-c-202612160212-12f17b",
+  "category": "cute",
+  "title": "A cute round piglet with a curly tail and rosy cheeks",
+  "prompt": "A cute round piglet with a curly tail and rosy cheeks",
+  "finalPrompt": "A cute round piglet with a curly tail and rosy cheeks\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 18,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:12:33.253Z",
+  "contentDescription": "A cheerful round piglet with rosy cheeks and a curly tail makes a simple coloring page for ages 3 to 8 to print and enjoy.",
+  "fileName": "cute-piglet-coloring-page.webp",
+  "altText": "Cute piglet coloring page with a curly tail",
+  "caption": "A cheerful round piglet with rosy cheeks and a curly tail makes a simple coloring page for ages 3 to 8 to print and enjoy.",
+  "groupH3": "Cute piglet coloring pages",
+  "seoTitle": "Cute Piglet Coloring Page With Curly Tail",
+  "seoDescription": "Color a cheerful round piglet with rosy cheeks and a curly tail. Download this free printable A4 PDF or enjoy coloring the piglet online.",
+  "seoKeywords": [
+    "piglet coloring page",
+    "cute pig coloring page",
+    "free pig coloring page",
+    "printable piglet coloring page",
+    "pig coloring page for kids",
+    "curly tail pig coloring page",
+    "farm animal coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:12:45.650Z",
+  "visionModel": "gpt-5.6-sol"
+}

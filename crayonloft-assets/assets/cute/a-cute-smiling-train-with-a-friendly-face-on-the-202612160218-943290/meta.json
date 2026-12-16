@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-smiling-train-with-a-friendly-face-on-the-202612160218-943290",
+  "category": "cute",
+  "title": "A cute smiling train with a friendly face on the front",
+  "prompt": "A cute smiling train with a friendly face on the front",
+  "finalPrompt": "A cute smiling train with a friendly face on the front\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 69,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:18:26.613Z",
+  "contentDescription": "A cheerful train rolls along the tracks beneath a puff of smoke, with bold details for ages 4 to 8; print this free train coloring page.",
+  "fileName": "cute-train-coloring-page.webp",
+  "altText": "Smiling train coloring page with a friendly face and round wheels",
+  "caption": "A cheerful train rolls along the tracks beneath a puff of smoke, with bold details for ages 4 to 8; print this free train coloring page.",
+  "groupH3": "Cute train coloring pages",
+  "seoTitle": "Cute Smiling Train Coloring Page for Kids",
+  "seoDescription": "Print this free smiling train coloring page as an A4 PDF or color it online. A friendly locomotive and bold outlines make a fun activity for kids.",
+  "seoKeywords": [
+    "train coloring page",
+    "smiling train coloring page",
+    "cute train coloring page",
+    "locomotive coloring page",
+    "printable train coloring page",
+    "free train coloring page",
+    "train coloring sheet"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:18:42.404Z",
+  "visionModel": "gpt-5.6-sol"
+}

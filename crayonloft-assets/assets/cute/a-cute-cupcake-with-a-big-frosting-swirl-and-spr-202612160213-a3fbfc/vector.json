@@ -1,0 +1,12 @@
+{
+  "width": 1024,
+  "height": 1400,
+  "regions": 22,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp"
+  ]
+}

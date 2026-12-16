@@ -1,0 +1,41 @@
+{
+  "id": "kuromi-celebrating-with-sparkles-202612152331-31b80d",
+  "category": "kuromi",
+  "title": "Kuromi Celebrating with Sparkles",
+  "prompt": "Kuromi Celebrating with Sparkles",
+  "finalPrompt": "Kuromi Celebrating with Sparkles\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 72,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:31:19.259Z",
+  "contentDescription": "Kuromi celebrates with a magic wand, gifts, hearts, and sparkles in this cheerful, bold-outline coloring page for kids ages 4 to 8.",
+  "fileName": "kuromi-celebration-coloring-page.webp",
+  "altText": "Kuromi coloring page with a skull emblem on her hood",
+  "caption": "Kuromi celebrates with a magic wand, gifts, hearts, and sparkles in this cheerful, bold-outline coloring page for kids ages 4 to 8.",
+  "groupH3": "Kuromi celebration coloring pages",
+  "seoTitle": "Cute Kuromi Celebration Coloring Page for Kids",
+  "seoDescription": "Celebrate with Kuromi, sparkles, hearts, and gifts. Download this free printable A4 PDF coloring page or color it online for creative fun.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi celebration coloring page",
+    "kuromi printable coloring sheet",
+    "kuromi coloring page for kids",
+    "sanrio coloring page",
+    "free kuromi coloring page",
+    "kuromi with gifts coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:32:20.381Z",
+  "visionModel": "gpt-5.6-sol"
+}

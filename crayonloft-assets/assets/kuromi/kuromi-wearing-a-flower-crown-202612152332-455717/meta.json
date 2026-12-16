@@ -1,0 +1,41 @@
+{
+  "id": "kuromi-wearing-a-flower-crown-202612152332-455717",
+  "category": "kuromi",
+  "title": "Kuromi Wearing a Flower Crown",
+  "prompt": "Kuromi Wearing a Flower Crown",
+  "finalPrompt": "Kuromi Wearing a Flower Crown\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 63,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:32:11.932Z",
+  "contentDescription": "Kuromi sits among flowers and hearts, wearing a flower crown; bold outlines and large spaces make this printable coloring page suitable for ages 5 to 9.",
+  "fileName": "kuromi-flower-crown-coloring-page.webp",
+  "altText": "Kuromi coloring page with a crown of flowers",
+  "caption": "Kuromi sits among flowers and hearts, wearing a flower crown; bold outlines and large spaces make this printable coloring page suitable for ages 5 to 9.",
+  "groupH3": "Kuromi flower crown coloring pages",
+  "seoTitle": "Cute Kuromi Flower Crown Coloring Page Printable",
+  "seoDescription": "Print this free Kuromi flower crown coloring page as an A4 PDF or color online. Enjoy bold outlines, cheerful flowers, hearts, and a cute seated Kuromi.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi flower crown",
+    "kuromi printable coloring",
+    "sanrio coloring page",
+    "cute kuromi coloring sheet",
+    "flower crown coloring page",
+    "free kuromi coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:31:27.562Z",
+  "visionModel": "gpt-5.6-sol"
+}

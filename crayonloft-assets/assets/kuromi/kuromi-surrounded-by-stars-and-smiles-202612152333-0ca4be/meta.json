@@ -1,0 +1,41 @@
+{
+  "id": "kuromi-surrounded-by-stars-and-smiles-202612152333-0ca4be",
+  "category": "kuromi",
+  "title": "Kuromi Surrounded by Stars and Smiles",
+  "prompt": "Kuromi Surrounded by Stars and Smiles",
+  "finalPrompt": "Kuromi Surrounded by Stars and Smiles\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 35,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:33:20.975Z",
+  "contentDescription": "Kuromi smiles and winks among cheerful stars, with bold, simple outlines suited to young colorists ages 4 to 8; print this free Kuromi coloring page.",
+  "fileName": "kuromi-stars-coloring-page.webp",
+  "altText": "Kuromi with a skull emblem on her hood coloring page",
+  "caption": "Kuromi smiles and winks among cheerful stars, with bold, simple outlines suited to young colorists ages 4 to 8; print this free Kuromi coloring page.",
+  "groupH3": "Kuromi coloring pages with stars",
+  "seoTitle": "Cute Kuromi Stars and Smiles Coloring Page",
+  "seoDescription": "Color cheerful Kuromi surrounded by smiling stars in this free printable A4 PDF coloring page, perfect for kids to print or color online.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi printable coloring sheet",
+    "cute kuromi coloring page",
+    "kuromi stars coloring page",
+    "sanrio coloring page",
+    "free kuromi coloring page",
+    "kuromi coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:30:48.222Z",
+  "visionModel": "gpt-5.6-sol"
+}

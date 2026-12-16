@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-astronaut-with-a-round-helmet-and-a-big-s-202612160215-7081ed",
+  "category": "cute",
+  "title": "A cute astronaut with a round helmet and a big smile",
+  "prompt": "A cute astronaut with a round helmet and a big smile",
+  "finalPrompt": "A cute astronaut with a round helmet and a big smile\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 43,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:15:47.561Z",
+  "contentDescription": "A smiling astronaut waves in a detailed space suit, with bold outlines for young artists ages 4 to 8; print this free astronaut coloring page.",
+  "fileName": "cute-astronaut-coloring-page.webp",
+  "altText": "Cute astronaut coloring page with a round helmet and waving hand",
+  "caption": "A smiling astronaut waves in a detailed space suit, with bold outlines for young artists ages 4 to 8; print this free astronaut coloring page.",
+  "groupH3": "Cute astronaut coloring pages",
+  "seoTitle": "Cute Astronaut Coloring Page With a Big Smile",
+  "seoDescription": "Print this free cute astronaut coloring page as an A4 PDF or color online, featuring a smiling space explorer in a round helmet and suit.",
+  "seoKeywords": [
+    "astronaut coloring page",
+    "cute astronaut coloring page",
+    "space coloring page",
+    "free printable astronaut",
+    "astronaut coloring sheet",
+    "kids space coloring",
+    "astronaut coloring page pdf"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:15:58.844Z",
+  "visionModel": "gpt-5.6-sol"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "a-cute-chubby-baby-chick-with-tiny-wings-202612160212-2a6afe",
+  "category": "cute",
+  "title": "A cute chubby baby chick with tiny wings",
+  "prompt": "A cute chubby baby chick with tiny wings",
+  "finalPrompt": "A cute chubby baby chick with tiny wings\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 9,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:12:07.933Z",
+  "contentDescription": "A cheerful chubby baby chick spreads its tiny wings, featuring large simple spaces ideal for preschoolers seeking an easy chick coloring page.",
+  "fileName": "chubby-baby-chick-coloring-page.webp",
+  "altText": "Cute chubby baby chick with tiny outstretched wings coloring page",
+  "caption": "A cheerful chubby baby chick spreads its tiny wings, featuring large simple spaces ideal for preschoolers seeking an easy chick coloring page.",
+  "groupH3": "Cute baby chick coloring pages",
+  "seoTitle": "Cute Chubby Baby Chick Coloring Page for Kids",
+  "seoDescription": "Color this cute chubby baby chick with tiny wings and simple outlines. Download the free printable A4 PDF or enjoy coloring online.",
+  "seoKeywords": [
+    "baby chick coloring page",
+    "cute chick coloring page",
+    "chubby chick coloring page",
+    "easy chick coloring page",
+    "chick coloring page for kids",
+    "preschool chick coloring sheet",
+    "free printable chick coloring page",
+    "spring animal coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:12:15.863Z",
+  "visionModel": "gpt-5.6-sol"
+}

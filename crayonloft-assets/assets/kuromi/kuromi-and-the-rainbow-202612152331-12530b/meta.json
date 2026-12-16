@@ -1,0 +1,41 @@
+{
+  "id": "kuromi-and-the-rainbow-202612152331-12530b",
+  "category": "kuromi",
+  "title": "Kuromi and the Rainbow",
+  "prompt": "Kuromi and the Rainbow",
+  "finalPrompt": "Kuromi and the Rainbow\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 45,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:31:35.143Z",
+  "contentDescription": "Kuromi holds a heart-topped wand beneath a rainbow, surrounded by stars and clouds; bold outlines make this easy Kuromi coloring page suitable for ages 5 to 9.",
+  "fileName": "kuromi-rainbow-coloring-page.webp",
+  "altText": "Kuromi coloring page with a skull on her hood",
+  "caption": "Kuromi holds a heart-topped wand beneath a rainbow, surrounded by stars and clouds; bold outlines make this easy Kuromi coloring page suitable for ages 5 to 9.",
+  "groupH3": "Kuromi rainbow coloring pages",
+  "seoTitle": "Kuromi and the Rainbow Coloring Page for Kids",
+  "seoDescription": "Color Kuromi beneath a rainbow with stars, clouds, and hearts. Download this free printable A4 PDF or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "kuromi rainbow coloring page",
+    "kuromi printable coloring sheet",
+    "sanrio coloring page",
+    "kuromi coloring for kids",
+    "free kuromi coloring page",
+    "rainbow coloring page"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:32:05.600Z",
+  "visionModel": "gpt-5.6-sol"
+}

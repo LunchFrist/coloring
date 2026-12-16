@@ -1,0 +1,43 @@
+{
+  "id": "a-unicorn-with-a-rainbow-colored-mane-and-tail-202612160301-e0a9ec",
+  "category": "unicorn",
+  "title": "A unicorn with a rainbow-colored mane and tail",
+  "prompt": "A unicorn with a rainbow-colored mane and tail",
+  "finalPrompt": "A unicorn with a rainbow-colored mane and tail\n\nScene object limit (easy level, 简单（2–3 个物体）): show 2 to 3 main objects (at most 3 main objects) in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 3,
+  "objectTier": "easy",
+  "width": 1024,
+  "height": 1400,
+  "regions": 36,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T03:01:30.488Z",
+  "contentDescription": "A smiling unicorn stands beneath a rainbow, with flowing mane and tail to color; simple outlines make this rainbow unicorn coloring page fun for ages 4 to 8.",
+  "fileName": "rainbow-unicorn-coloring-page.webp",
+  "altText": "Smiling unicorn coloring page with a flowing mane beneath a rainbow",
+  "caption": "A smiling unicorn stands beneath a rainbow, with flowing mane and tail to color; simple outlines make this rainbow unicorn coloring page fun for ages 4 to 8.",
+  "groupH3": "Rainbow unicorn coloring pages",
+  "seoTitle": "Cute Rainbow Unicorn Coloring Page for Kids",
+  "seoDescription": "Print this free rainbow unicorn coloring page as an A4 PDF or color online. Add bright colors to the unicorn’s flowing mane, tail, and rainbow.",
+  "seoKeywords": [
+    "rainbow unicorn coloring page",
+    "unicorn coloring page",
+    "cute unicorn coloring sheet",
+    "unicorn printable for kids",
+    "free unicorn coloring page",
+    "rainbow coloring page",
+    "unicorn coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T03:02:23.443Z",
+  "visionModel": "gpt-5.6-sol"
+}

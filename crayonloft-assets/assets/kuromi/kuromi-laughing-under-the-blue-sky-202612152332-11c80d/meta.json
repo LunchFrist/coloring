@@ -1,0 +1,42 @@
+{
+  "id": "kuromi-laughing-under-the-blue-sky-202612152332-11c80d",
+  "category": "kuromi",
+  "title": "Kuromi Laughing Under the Blue Sky",
+  "prompt": "Kuromi Laughing Under the Blue Sky",
+  "finalPrompt": "Kuromi Laughing Under the Blue Sky\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "width": 1024,
+  "height": 1400,
+  "regions": 40,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-15T23:32:27.252Z",
+  "contentDescription": "Kuromi laughs beneath a bright sun among clouds and flowers in this easy coloring page for kids ages 4 to 8.",
+  "fileName": "laughing-kuromi-coloring-page.webp",
+  "altText": "Laughing Kuromi coloring page with a skull-topped jester hood",
+  "caption": "Kuromi laughs beneath a bright sun among clouds and flowers in this easy coloring page for kids ages 4 to 8.",
+  "groupH3": "Laughing Kuromi coloring pages",
+  "seoTitle": "Laughing Kuromi Under Sunny Sky Coloring Page",
+  "seoDescription": "Color cheerful Kuromi laughing beneath the sun with clouds and flowers. Download the free printable A4 PDF or enjoy coloring online.",
+  "seoKeywords": [
+    "kuromi coloring page",
+    "laughing kuromi coloring page",
+    "cute kuromi printable",
+    "kuromi under the sun",
+    "free kuromi coloring page",
+    "kuromi a4 pdf",
+    "sanrio coloring pages",
+    "easy coloring pages for kids"
+  ],
+  "visionUpdatedAt": "2026-12-16T07:31:13.296Z",
+  "visionModel": "gpt-5.6-sol"
+}

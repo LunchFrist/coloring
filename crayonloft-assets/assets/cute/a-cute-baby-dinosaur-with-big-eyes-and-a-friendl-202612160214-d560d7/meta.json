@@ -1,0 +1,42 @@
+{
+  "id": "a-cute-baby-dinosaur-with-big-eyes-and-a-friendl-202612160214-d560d7",
+  "category": "cute",
+  "title": "A cute baby dinosaur with big eyes and a friendly smile",
+  "prompt": "A cute baby dinosaur with big eyes and a friendly smile",
+  "finalPrompt": "A cute baby dinosaur with big eyes and a friendly smile\n\nScene object limit: show at most 2 main objects in the picture. Do not add extra objects beyond this limit.\n\nChildren's coloring book page, black line art only, white background, clean bold closed outlines, simple shapes, no shading, no grayscale, no color, no text, full page composition, leave margin around all objects.",
+  "revisedPrompt": "",
+  "model": "gpt-image-2.5-sunburst",
+  "requestedSize": "1024x1536",
+  "source": "ai",
+  "objectLimit": 2,
+  "width": 1024,
+  "height": 1400,
+  "regions": 37,
+  "closed": true,
+  "files": [
+    "line.png",
+    "fillable.svg",
+    "print.pdf",
+    "thumb.webp",
+    "original.png"
+  ],
+  "createdAt": "2026-12-16T02:14:18.349Z",
+  "contentDescription": "A smiling baby dinosaur stands with big sparkling eyes and simple outlines, making this cute dinosaur coloring page ideal for children ages 3 to 8.",
+  "fileName": "cute-baby-dinosaur-coloring-page.webp",
+  "altText": "Cute baby dinosaur with big sparkling eyes coloring page",
+  "caption": "A smiling baby dinosaur stands with big sparkling eyes and simple outlines, making this cute dinosaur coloring page ideal for children ages 3 to 8.",
+  "groupH3": "Cute baby dinosaur coloring pages",
+  "seoTitle": "Cute Baby Dinosaur Coloring Page for Kids",
+  "seoDescription": "Color this cute baby dinosaur with big eyes and a friendly smile. Download the free printable A4 PDF or enjoy coloring online with kids.",
+  "seoKeywords": [
+    "cute baby dinosaur coloring page",
+    "dinosaur coloring page for kids",
+    "baby dinosaur printable",
+    "free dinosaur coloring page",
+    "easy dinosaur coloring sheet",
+    "printable a4 dinosaur pdf",
+    "dinosaur coloring online"
+  ],
+  "visionUpdatedAt": "2026-12-16T02:14:27.101Z",
+  "visionModel": "gpt-5.6-sol"
+}
